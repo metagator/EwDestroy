@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: |cff00c0ffEwDestroy|r
+## Notes: EwDestroy for 3.3.5
+## Author: Ewbrotha
+## Version: 2.1.3
+## SavedVariables: EwDestroyDB
+
+Core.lua
+UI.lua
